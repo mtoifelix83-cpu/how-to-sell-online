@@ -349,10 +349,4 @@ Your future in online business begins with the actions you take today.
 
 ---
 
-END OF CHAPTER 15
 
-END OF BOOK
-
-HOW TO SELL ONLINE
-
-AUTHOR: FELIX MTOI
