@@ -295,6 +295,6 @@ Key Lesson:
 
 "People do not simply buy products online. They buy confidence, convenience, reliability, and the promise of a good experience."
 
-End of Chapter Six
+End of Chapter Seven
 
 AUTHOR: FELIX MTOI
