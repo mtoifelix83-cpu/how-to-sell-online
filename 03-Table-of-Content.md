@@ -9,7 +9,7 @@ PRELIMINARY PAGES
 
 MAIN CONTENT
 
-Chapter 1: Understanding Online Selling
+Chapter 1: Understanding the World of Online Selling
 
 Chapter 2: Building a Strong Business Foundation
 
