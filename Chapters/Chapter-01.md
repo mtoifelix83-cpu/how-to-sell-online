@@ -7,7 +7,7 @@ Author: FELIX MTOI
 
 ---
 
-CHAPTER 1: UNDERSTANDING THE WORLD OF ONLINE SELLING
+CHAPTER 1: Understanding the World of Online Selling
 
 Introduction
 
