@@ -9,9 +9,8 @@
 - Acknowledgements
 - A Message Before You Begin
 - Introduction
-
-### MAIN CONTENT
-
+ Building Strategic Partnerships and Business Networks
+ Building Strategic Partnerships and Business Networks
 1. Understanding the World of Online Selling
 2. Building a Strong Business Foundation
 3. Selling Through WhatsApp Business
