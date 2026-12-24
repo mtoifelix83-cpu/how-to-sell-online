@@ -4,7 +4,7 @@ BUILDING TRUST AND CREDIBILITY IN ONLINE BUSINESS
 
 Author: FELIX MTOI
 
-6.1 Introduction
+7.1 Introduction
 
 Trust is one of the most important factors in online business. Unlike traditional shopping, where customers can physically see products, touch them, and interact directly with sellers, online customers often make purchasing decisions based on the information presented to them.
 
@@ -14,7 +14,7 @@ Building trust is therefore not optional. It is a fundamental part of creating a
 
 This chapter explains how entrepreneurs can establish credibility, attract confident customers, protect buyers, and develop long-term business relationships.
 
-6.2 Why Trust Matters in Online Selling
+7.2 Why Trust Matters in Online Selling
 
 Trust influences almost every stage of the online customer journey.
 
@@ -31,7 +31,7 @@ When businesses answer these questions effectively, customers become more comfor
 
 A trustworthy business does not simply focus on making sales. It focuses on delivering promises and maintaining customer satisfaction.
 
-6.3 Use Real Product Images and Videos
+7.3 Use Real Product Images and Videos
 
 One of the biggest mistakes online sellers make is using misleading product pictures.
 
@@ -57,7 +57,7 @@ Business B uploads original photographs and a short video showing the shoes from
 
 Even if both businesses offer the same price, Business B may gain more customer confidence because buyers can see what they are actually purchasing.
 
-6.4 Provide Accurate Product Descriptions
+7.4 Provide Accurate Product Descriptions
 
 A good product description helps customers understand exactly what they are buying.
 
@@ -84,7 +84,7 @@ Write:
 
 Accurate information reduces misunderstandings and helps customers make informed decisions.
 
-6.5 Make Your Business Easy to Contact
+7.5 Make Your Business Easy to Contact
 
 Customers are more confident when they know how to reach a seller.
 
@@ -103,7 +103,7 @@ Respond to customer enquiries professionally and within a reasonable time.
 
 Ignoring customer messages can damage your reputation and cause potential buyers to purchase elsewhere.
 
-6.6 Display Customer Reviews and Testimonials
+7.6 Display Customer Reviews and Testimonials
 
 Customer feedback is a powerful way to establish credibility.
 
@@ -125,7 +125,7 @@ Never create fake reviews or purchase misleading testimonials.
 
 A business built on false customer feedback may achieve temporary sales but risks losing long-term credibility.
 
-6.7 Create a Safe and Reliable Payment Experience
+7.7 Create a Safe and Reliable Payment Experience
 
 Payment security is an essential part of online selling.
 
@@ -144,7 +144,7 @@ For businesses operating in Tanzania, mobile payment options such as M-Pesa, Air
 
 Never ask customers to share their PINs or passwords.
 
-6.8 Be Transparent About Delivery and Returns
+7.8 Be Transparent About Delivery and Returns
 
 Delivery problems can destroy customer confidence.
 
@@ -161,7 +161,7 @@ Do not promise same-day delivery when you cannot reliably provide it.
 
 Transparency creates realistic expectations and reduces unnecessary disputes.
 
-6.9 Build a Professional Online Presence
+7.9 Build a Professional Online Presence
 
 Your online appearance influences how customers perceive your business.
 
@@ -179,7 +179,7 @@ Your social media pages should not look abandoned.
 
 Publish relevant information regularly and ensure that customers can easily understand what your business offers.
 
-6.10 Turn Customer Satisfaction into Long-Term Relationships
+7.10 Turn Customer Satisfaction into Long-Term Relationships
 
 A successful online business does not end its relationship with a customer after receiving payment.
 
@@ -195,7 +195,7 @@ Remember that a satisfied customer may return and recommend your business to oth
 
 This creates an opportunity for organic growth through referrals and repeat purchases.
 
-6.11 Practical Business Example
+7.11 Practical Business Example
 
 Consider a small business selling household appliances online.
 
@@ -222,7 +222,7 @@ These improvements make the business more transparent and easier to trust.
 
 The lesson is simple: customers are more comfortable purchasing from businesses that communicate clearly and consistently deliver what they promise.
 
-6.12 Common Mistakes That Destroy Online Business Trust
+7.12 Common Mistakes That Destroy Online Business Trust
 
 Avoid these mistakes:
 
@@ -237,7 +237,7 @@ Avoid these mistakes:
 
 A single dishonest transaction can damage a reputation that took years to establish.
 
-6.13 Practical Exercises
+7.13 Practical Exercises
 
 Complete the following exercises to apply the lessons in this chapter.
 
@@ -279,7 +279,7 @@ Create a simple plan explaining how your business will:
 - Protect customer information.
 - Maintain long-term relationships.
 
-6.14 Chapter Summary
+7.14 Chapter Summary
 
 Trust is the foundation of successful online selling.
 
